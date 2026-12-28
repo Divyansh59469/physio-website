@@ -1,0 +1,41 @@
+.section {
+  padding: 4rem 6%;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.center p {
+  max-width: 65ch;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.soft {
+  background: var(--bg-soft);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  padding: 1.5rem;
+  background: var(--bg);
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card svg {
+  color: var(--primary);
+}
