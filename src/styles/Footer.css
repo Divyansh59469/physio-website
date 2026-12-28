@@ -1,0 +1,21 @@
+.footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  padding: 3rem 6%;
+  background: var(--primary-dark);
+  color: #ffffff;
+}
+
+.footer h3,
+.footer h4 {
+  margin-bottom: 0.75rem;
+}
+
+.footer a {
+  display: block;
+}
+
+.footer a:hover {
+  color: var(--accent);
+}
