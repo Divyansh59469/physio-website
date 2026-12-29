@@ -1,4 +1,4 @@
-import Intro from "../components/Intro";
+import AboutIntro from "../components/AboutIntro";
 import Services from "../components/Services";
 import Approaches from "../components/Approaches";
 import Experts from "../components/Experts";
@@ -9,7 +9,7 @@ import { values, reasons, facilities } from "../data/content";
 export default function About() {
   return (
     <>
-      <Intro />
+      <AboutIntro />
       <CardSection heading="Who we are" items={values} soft />
       <Services />
       <Approaches />
