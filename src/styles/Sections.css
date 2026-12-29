@@ -72,3 +72,6 @@
   object-fit: cover;
   border-radius: 0.75rem;
 }
+.center p + p {
+  margin-top: 1rem;
+}

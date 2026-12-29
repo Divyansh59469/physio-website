@@ -10,7 +10,7 @@ export default function About() {
   return (
     <>
       <AboutIntro />
-      <CardSection heading="Who we are" items={values} soft />
+      <CardSection heading="Who we are" items={values} />
       <Services />
       <Approaches />
       <Experts />
