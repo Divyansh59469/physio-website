@@ -1,3 +1,22 @@
+import Intro from "../components/Intro";
+import Services from "../components/Services";
+import Approaches from "../components/Approaches";
+import Experts from "../components/Experts";
+import CardSection from "../components/CardSection";
+import CallToAction from "../components/CallToAction";
+import { values, reasons, facilities } from "../data/content";
+
 export default function About() {
-  return <h1>About Us</h1>;
+  return (
+    <>
+      <Intro />
+      <CardSection heading="Who we are" items={values} soft />
+      <Services />
+      <Approaches />
+      <Experts />
+      <CardSection heading="Why choose us" items={reasons} />
+      <CardSection heading="Facilities and patient care" items={facilities} soft />
+      <CallToAction />
+    </>
+  );
 }
